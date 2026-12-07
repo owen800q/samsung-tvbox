@@ -7,6 +7,7 @@ export const SOURCES = [
   { id: 'guovin-v4', name: 'IPTV-API IPv4 (Guovin)', url: 'https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u', on: true },
   { id: 'zbds-v4', name: '直播电视 IPv4 (zbds)', url: 'https://live.zbds.top/tv/iptv4.m3u', on: true },
   { id: 'burningc4', name: 'BurningC4 IPv4', url: 'https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u', on: true },
+  { id: 'freetv', name: 'FreeTV', url: 'https://freetv.us.ci/live.m3u' },
   { id: 'myiptv-v4', name: 'myIPTV IPv4', url: 'https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u' },
   { id: 'kimentanm', name: 'Kimentanm (部分 IPv6)', url: 'https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u' },
   { id: 'guovin', name: 'IPTV-API 默认 (Guovin)', url: 'https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u' },
